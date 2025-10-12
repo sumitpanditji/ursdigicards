@@ -34,21 +34,21 @@ const Contact = () => {
     {
       icon: '📧',
       title: 'Email',
-      details: 'hello@digicards.com',
+      details: 'ask.digicards@gamil.com',
       description: 'Send us an email anytime'
     },
     {
       icon: '📞',
       title: 'Phone',
-      details: '+1 (555) 123-4567',
+      details: '+91 8050801461',
       description: 'Mon-Fri 9AM-6PM EST'
     },
-    {
-      icon: '📍',
-      title: 'Address',
-      details: '123 Design Street',
-      description: 'Creative City, CC 12345'
-    },
+    // {
+    //   icon: '📍',
+    //   title: 'Address',
+    //   details: '123 Design Street',
+    //   description: 'Creative City, CC 12345'
+    // },
     {
       icon: '💬',
       title: 'Live Chat',
@@ -58,7 +58,7 @@ const Contact = () => {
   ];
 
   const socialLinks = [
-    { name: 'Instagram', icon: '📷', url: 'https://instagram.com', followers: '10K+' },
+    { name: 'Instagram@urs_digicards', icon: '📷', url: 'https://instagram.com/urs_digicards', followers: '10K+' },
     { name: 'Facebook', icon: '📘', url: 'https://facebook.com', followers: '5K+' },
     { name: 'Twitter', icon: '🐦', url: 'https://twitter.com', followers: '3K+' },
     { name: 'Pinterest', icon: '📌', url: 'https://pinterest.com', followers: '8K+' }

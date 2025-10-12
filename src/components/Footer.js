@@ -43,7 +43,7 @@ const Footer = () => {
               <div className="w-10 h-10 bg-gradient-to-r from-primary to-orange-500 rounded-lg flex items-center justify-center">
                 <span className="text-white font-bold text-xl">D</span>
               </div>
-              <span className="font-lobster text-2xl text-gradient font-bold">DigiCards</span>
+              <span className="font-lobster text-2xl text-gradient font-bold">digiCards</span>
             </div>
             <p className="text-gray-300 text-sm">
               Create & share beautiful digital cards instantly. Making your special moments even more memorable.
@@ -121,18 +121,18 @@ const Footer = () => {
           whileInView={{ opacity: 1, y: 0 }}
           className="mt-12 pt-8 border-t border-gray-800"
         >
-          <div className="max-w-md mx-auto text-center">
+          <div className="max-w-sm mx-auto text-center px-4">
             <h3 className="font-semibold text-lg mb-2">Stay Updated</h3>
             <p className="text-gray-300 text-sm mb-4">
               Get the latest templates and design tips delivered to your inbox.
             </p>
-            <div className="flex">
+            <div className="flex flex-col gap-2 w-full">
               <input
                 type="email"
                 placeholder="Enter your email"
-                className="flex-1 px-4 py-2 rounded-l-lg bg-gray-800 border border-gray-700 text-white placeholder-gray-400 focus:outline-none focus:border-primary"
+                className="w-full px-4 py-2 rounded-lg bg-gray-800 border border-gray-700 text-white placeholder-gray-400 focus:outline-none focus:border-primary"
               />
-              <button className="px-6 py-2 bg-gradient-to-r from-primary to-orange-500 text-white rounded-r-lg hover:shadow-lg transition-all duration-300">
+              <button className="w-full px-6 py-2 bg-gradient-to-r from-primary to-orange-500 text-white rounded-lg hover:shadow-lg transition-all duration-300">
                 Subscribe
               </button>
             </div>
@@ -142,7 +142,7 @@ const Footer = () => {
         {/* Bottom Bar */}
         <div className="mt-12 pt-8 border-t border-gray-800 flex flex-col md:flex-row justify-between items-center">
           <p className="text-gray-400 text-sm">
-            © {currentYear} DigiCards. All rights reserved.
+            © {currentYear} digiCards. All rights reserved.
           </p>
           <div className="flex space-x-6 mt-4 md:mt-0">
             <Link to="/privacy" className="text-gray-400 hover:text-primary text-sm">

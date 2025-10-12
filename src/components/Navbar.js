@@ -33,23 +33,24 @@ const Navbar = () => {
         isScrolled ? 'bg-white shadow-lg' : 'bg-white/95 backdrop-blur-sm'
       }`}
     >
+      <div className="w-full overflow-hidden">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex justify-between items-center h-16">
           {/* Logo */}
-          <Link to="/" className="flex items-center space-x-2">
-            <div className="w-10 h-10 bg-gradient-to-r from-primary to-orange-500 rounded-lg flex items-center justify-center">
-              <span className="text-white font-bold text-xl">D</span>
+          <Link to="/" className="flex items-center space-x-2 flex-shrink-0">
+            <div className="w-8 h-8 sm:w-10 sm:h-10 bg-gradient-to-r from-primary to-orange-500 rounded-lg flex items-center justify-center">
+              <span className="text-white font-bold text-lg sm:text-xl">D</span>
             </div>
-            <span className="font-lobster text-2xl text-gradient font-bold">DigiCards</span>
+            <span className="font-lobster text-xl sm:text-2xl text-gradient font-bold">digiCards</span>
           </Link>
 
           {/* Desktop Navigation */}
-          <div className="hidden md:flex items-center space-x-8">
+          <div className="hidden md:flex items-center space-x-6 lg:space-x-8">
             {navItems.map((item) => (
               <Link
                 key={item.name}
                 to={item.path}
-                className={`font-medium transition-colors duration-200 ${
+                className={`font-medium transition-colors duration-200 whitespace-nowrap ${
                   location.pathname === item.path
                     ? 'text-primary'
                     : 'text-gray-700 hover:text-primary'
@@ -61,20 +62,20 @@ const Navbar = () => {
           </div>
 
           {/* CTA Buttons */}
-          <div className="hidden md:flex items-center space-x-4">
-            <Link to="/login" className="text-gray-700 hover:text-primary font-medium">
+          <div className="hidden md:flex items-center space-x-3 lg:space-x-4">
+            <Link to="/login" className="text-gray-700 hover:text-primary font-medium whitespace-nowrap">
               Login
             </Link>
-            <Link to="/signup" className="btn-primary">
+            <Link to="/signup" className="btn-primary whitespace-nowrap">
               Sign Up
             </Link>
           </div>
 
           {/* Mobile menu button */}
-          <div className="md:hidden">
+          <div className="md:hidden flex-shrink-0">
             <button
               onClick={() => setIsOpen(!isOpen)}
-              className="text-gray-700 hover:text-primary focus:outline-none"
+              className="text-gray-700 hover:text-primary focus:outline-none p-1"
             >
               <svg className="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                 {isOpen ? (
@@ -129,6 +130,7 @@ const Navbar = () => {
             </div>
           </motion.div>
         )}
+      </div>
       </div>
     </motion.nav>
   );

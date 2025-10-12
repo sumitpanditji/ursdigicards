@@ -158,7 +158,7 @@ const Categories = () => {
                       <h3 className="font-semibold text-gray-900 mb-2">{template.title}</h3>
                       <p className="text-gray-600 text-sm mb-4 line-clamp-2">{template.description}</p>
                       <div className="flex items-center justify-between">
-                        <span className="text-lg font-bold text-primary">${template.price}</span>
+                        <span className="text-lg font-bold text-primary">₹{template.price}</span>
                         <span className="text-gray-500 text-sm">{template.category}</span>
                       </div>
                     </div>
@@ -224,7 +224,7 @@ const Categories = () => {
                         <span className="text-sm text-gray-500 bg-gray-100 px-2 py-1 rounded-full">
                           {template.category}
                         </span>
-                        <span className="text-lg font-bold text-primary">${template.price}</span>
+                        <span className="text-lg font-bold text-primary">₹{template.price}</span>
                       </div>
                       <h3 className="font-semibold text-gray-900 mb-2">{template.title}</h3>
                       <p className="text-gray-600 text-sm line-clamp-2">{template.description}</p>

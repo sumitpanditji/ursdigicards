@@ -66,10 +66,10 @@ const Signup = () => {
               <div className="w-12 h-12 bg-gradient-to-r from-primary to-orange-500 rounded-lg flex items-center justify-center">
                 <span className="text-white font-bold text-2xl">D</span>
               </div>
-              <span className="font-lobster text-3xl text-gradient font-bold">DigiCards</span>
+              <span className="font-lobster text-3xl text-gradient font-bold">digiCards</span>
             </div>
             <h1 className="text-3xl font-lobster text-gradient mb-2">Create Account</h1>
-            <p className="text-gray-600">Join DigiCards and start creating beautiful invitations</p>
+            <p className="text-gray-600">Join digiCards and start creating beautiful invitations</p>
           </div>
 
           {/* Social Signup */}

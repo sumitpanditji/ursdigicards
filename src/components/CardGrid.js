@@ -60,9 +60,9 @@ const CardGrid = ({ templates, showFilters = false, onFilterChange }) => {
                 className="w-full px-3 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent"
               >
                 <option value="">All Prices</option>
-                <option value="0-10">Under $10</option>
-                <option value="10-20">$10 - $20</option>
-                <option value="20+">$20+</option>
+                <option value="0-1000">Under ₹1000</option>
+                <option value="1000-2000">₹1000 - ₹2000</option>
+                <option value="2000+">₹2000+</option>
               </select>
             </div>
             <div>
@@ -120,7 +120,7 @@ const CardGrid = ({ templates, showFilters = false, onFilterChange }) => {
                   {template.category}
                 </span>
                 <span className="text-lg font-bold text-primary">
-                  ${template.price}
+                  ₹{template.price}
                 </span>
               </div>
               

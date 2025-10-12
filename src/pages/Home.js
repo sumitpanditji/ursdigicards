@@ -164,7 +164,7 @@ const Home = () => {
         </div>
       </section>
 
-      {/* Why Choose DigiCards */}
+      {/* Why Choose digiCards */}
       <section className="py-20 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <motion.div
@@ -174,7 +174,7 @@ const Home = () => {
             className="text-center mb-16"
           >
             <h2 className="text-4xl md:text-5xl font-lobster text-gradient mb-4">
-              Why Choose DigiCards?
+              Why Choose digiCards?
             </h2>
             <p className="text-xl text-gray-600 max-w-2xl mx-auto">
               We make creating beautiful invitations effortless
@@ -232,7 +232,7 @@ const Home = () => {
               What Our Customers Say
             </h2>
             <p className="text-xl text-gray-600 max-w-2xl mx-auto">
-              Join thousands of happy customers who love their DigiCards
+              Join thousands of happy customers who love their digiCards
             </p>
           </motion.div>
 

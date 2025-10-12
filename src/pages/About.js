@@ -71,7 +71,7 @@ const About = () => {
             className="text-center"
           >
             <h1 className="text-4xl md:text-6xl font-lobster text-gradient mb-6">
-              About DigiCards
+              About digiCards
             </h1>
             <p className="text-xl text-gray-600 max-w-3xl mx-auto">
               We're passionate about making your special moments even more memorable 
@@ -93,7 +93,7 @@ const About = () => {
               <h2 className="text-4xl font-lobster text-gradient mb-6">Our Story</h2>
               <div className="space-y-4 text-gray-700 leading-relaxed">
                 <p>
-                  DigiCards was born from a simple idea: making beautiful invitations accessible to everyone. 
+                  digiCards was born from a simple idea: making beautiful invitations accessible to everyone. 
                   Founded in 2020 by a team of passionate designers and developers, we noticed that creating 
                   stunning digital invitations was either too expensive or too complicated for most people.
                 </p>
@@ -181,7 +181,7 @@ const About = () => {
           >
             <h2 className="text-4xl font-lobster text-gradient mb-4">Meet Our Team</h2>
             <p className="text-xl text-gray-600 max-w-2xl mx-auto">
-              The creative minds behind DigiCards
+              The creative minds behind digiCards
             </p>
           </motion.div>
 

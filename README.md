@@ -1,4 +1,4 @@
-# DigiCards - Digital Invitation Cards Platform
+# digiCards - Digital Invitation Cards Platform
 
 A beautiful, modern, and responsive website for browsing, previewing, and purchasing digital invitation card templates for various occasions.
 
@@ -80,7 +80,7 @@ Edit `src/data/templates.js` to add new template data:
   id: 9,
   title: "New Template",
   category: "Birthday",
-  price: 15.99,
+  price: 1327, // ₹1327
   image: "image-url",
   description: "Template description",
   popular: false,
@@ -144,4 +144,4 @@ For questions or support, please contact us through the Contact page or email he
 
 ---
 
-**DigiCards** - Create & Share Beautiful Digital Cards Instantly 🎉
+**digiCards** - Create & Share Beautiful Digital Cards Instantly 🎉

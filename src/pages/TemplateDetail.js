@@ -35,7 +35,7 @@ const TemplateDetail = () => {
 
   const handleBuyNow = () => {
     // In a real app, this would integrate with a payment system
-    alert(`Added "${template.title}" to cart for $${template.price}`);
+    alert(`Added "${template.title}" to cart for ₹${template.price}`);
   };
 
   const handleCustomize = () => {
@@ -116,7 +116,7 @@ const TemplateDetail = () => {
               </h1>
               
               <div className="flex items-center space-x-4 mb-6">
-                <span className="text-3xl font-bold text-primary">${template.price}</span>
+                <span className="text-3xl font-bold text-primary">₹{template.price}</span>
                 <div className="flex items-center space-x-1">
                   {[...Array(5)].map((_, i) => (
                     <span key={i} className="text-yellow-400">★</span>
@@ -197,7 +197,7 @@ const TemplateDetail = () => {
                 onClick={handleBuyNow}
                 className="w-full btn-primary text-lg py-4"
               >
-                Buy Now - ${template.price}
+                Buy Now - ₹{template.price}
               </button>
               
               <button
@@ -268,7 +268,7 @@ const TemplateDetail = () => {
                   <div className="p-4">
                     <h3 className="font-semibold text-gray-900 mb-2">{relatedTemplate.title}</h3>
                     <div className="flex items-center justify-between">
-                      <span className="text-primary font-bold">${relatedTemplate.price}</span>
+                      <span className="text-primary font-bold">₹{relatedTemplate.price}</span>
                       <span className="text-gray-500 text-sm">{relatedTemplate.category}</span>
                     </div>
                   </div>

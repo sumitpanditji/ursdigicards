@@ -107,7 +107,7 @@ const Gallery = () => {
                     </div>
                     <div className="p-4">
                       <div className="flex items-center justify-between">
-                        <span className="text-primary font-bold text-lg">${template.price}</span>
+                        <span className="text-primary font-bold text-lg">₹{template.price}</span>
                         <div className="flex items-center space-x-1">
                           {[...Array(5)].map((_, i) => (
                             <span key={i} className="text-yellow-400 text-sm">★</span>
@@ -174,7 +174,7 @@ const Gallery = () => {
                     <p className="text-gray-600">{selectedImage.category}</p>
                   </div>
                   <div className="text-right">
-                    <div className="text-3xl font-bold text-primary">${selectedImage.price}</div>
+                    <div className="text-3xl font-bold text-primary">₹{selectedImage.price}</div>
                     <div className="flex items-center space-x-1">
                       {[...Array(5)].map((_, i) => (
                         <span key={i} className="text-yellow-400">★</span>
